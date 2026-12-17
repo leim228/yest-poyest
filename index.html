@@ -41,8 +41,7 @@ button,input,select{font-family:inherit}
 .clock{position:fixed;left:0;top:0;bottom:0;width:152px;z-index:60;
   background:linear-gradient(180deg,rgba(250,247,240,.96),rgba(242,236,224,.96));
   border-right:1px solid var(--line);backdrop-filter:blur(6px)}
-.clock-in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:20px 0;
-  position:sticky;top:0}
+.clock-in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:20px 0}
 .clock-rail{position:absolute;left:32px;top:0;bottom:0;width:1px;background:var(--line);height:auto}
 .clock-rail i{position:absolute;left:0;top:0;width:3px;margin-left:-1px;border-radius:2px;background:var(--pink);height:0}
 .tick{position:relative;display:block;padding:9px 10px 9px 52px;color:var(--muted);
@@ -87,8 +86,8 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.6vw,50px);lin
 .tlink.ghost{border-bottom-color:#c9cfe4}
 .sign-rate{margin-top:26px;font-size:14px;color:var(--muted)}
 .sign-rate b{color:var(--navy);font-size:16px}
-.sign-r{position:relative;overflow:hidden;background:var(--navy)}
-.sign-r img{width:100%;height:100%;object-fit:cover}
+.sign-r{position:relative;overflow:hidden;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.sign-r img{width:100%;height:100%;min-height:100%;object-fit:cover;object-position:center 42%}
 .sign-plate{position:absolute;right:22px;top:26px;background:rgba(255,255,255,.94);border:1px solid var(--line);
   padding:16px 13px;text-align:center;box-shadow:0 14px 34px rgba(27,37,87,.22)}
 .sign-plate .vert{writing-mode:vertical-rl;font-family:var(--serif);font-weight:700;font-size:15px;color:var(--navy);letter-spacing:1.5px;margin:0 auto}
@@ -235,7 +234,7 @@ h2{font-family:var(--serif);font-weight:900;font-size:clamp(30px,4.6vw,50px);lin
   .sign{grid-template-columns:1fr;min-height:0}
   .sign-l{padding:56px 6vw 44px}
   .sign-l::after{display:none}
-  .sign-r{height:46vh;min-height:280px}
+  .sign-r{height:46vh;min-height:280px;max-height:520px}
   .sign-plate{right:14px;top:14px;padding:12px 10px}
   .sign-plate .vert{font-size:13px}
   .lunch{grid-template-columns:1fr;gap:30px}
